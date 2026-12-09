@@ -1,2 +1,0 @@
-Procesador: 4 nucleos
-Disco: 256 GB
